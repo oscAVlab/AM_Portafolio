@@ -97,6 +97,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
 [data-en]{display:none}
 .en [data-es]{display:none}
 .en [data-en]{display:block}
+.en .bi[data-en]{display:flex}
 .en span[data-en]{display:inline}
 .en span[data-es]{display:none}
 @media(max-width:768px){
@@ -113,7 +114,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
   <button class="lb on" id="bes" onclick="setLang('es')">ES</button>
   <button class="lb" id="ben" onclick="setLang('en')">EN</button>
 </div>
-<div class="ui-ctr" id="uctr">1 / 10</div>
+<div class="ui-ctr" id="uctr">1 / 11</div>
 <button class="arr prev" onclick="goTo(cur-1)" aria-label="Anterior"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
 <button class="arr next" onclick="goTo(cur+1)" aria-label="Siguiente"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
 <div class="ui-dots" id="udots"></div>
@@ -134,6 +135,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
       <span class="role" data-en>Sound Engineer</span>
       <span class="role" data-es>Producción Musical &amp; Diseño Sonoro</span>
       <span class="role" data-en>Music Production &amp; Sound Design</span>
+      <span class="role">Apps, plugins &amp; firmware</span>
     </div>
     <div class="rule"></div>
     <div class="sp-row">
@@ -177,8 +179,8 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
         <div class="sub" data-es>Ha formado parte de proyectos del medio musical ecuatoriano obteniendo reconocimientos de Ibermúsicas, SAYCE y el Ministerio de Cultura.</div>
         <div class="sub" data-en>Part of Ecuador's music scene, earning recognition from Ibermúsicas, SAYCE, and Ecuador's Ministry of Culture.</div>
         <div class="hbar">
-          <p data-es>'Memoria' fue usada en una escena de <strong>Parthenope</strong>, la nueva película de <strong>Paolo Sorrentino</strong> (2024)</p>
-          <p data-en>'Memoria' was featured in a scene of <strong>Parthenope</strong>, the new film by <strong>Paolo Sorrentino</strong> (2024)</p>
+          <p data-es>'Memoria' fue usada en una escena de <strong>Parthenope</strong>, película de <strong>Paolo Sorrentino</strong> (2024), Premio CST a la mejor artista-técnica en Cannes por la fotografía de Daria D'Antonio</p>
+          <p data-en>'Memoria' was featured in a scene of <strong>Parthenope</strong>, a film by <strong>Paolo Sorrentino</strong> (2024) that won the CST Award for Best Artist-Technician at Cannes for Daria D'Antonio's cinematography</p>
         </div>
       </div>
       <div>
@@ -187,7 +189,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
           <div class="bi"><span data-es><strong>LaTorre</strong> — música tradicional ecuatoriana con producción contemporánea y tecnología escénica</span><span data-en><strong>LaTorre</strong> — traditional Ecuadorian music with contemporary production and live technology</span></div>
           <div class="bi"><span data-es><strong>EVHA</strong> — electrónica experimental desde la identidad andina y amazónica</span><span data-en><strong>EVHA</strong> — experimental electronics built from Andean and Amazonian identity</span></div>
           <div class="bi"><span data-es>Sistema en vivo de EVHA con <strong>Reaktor</strong> fue auspiciado y destacado por <strong>Native Instruments</strong></span><span data-en>EVHA's live <strong>Reaktor</strong> system was sponsored and featured by <strong>Native Instruments</strong></span></div>
-          <div class="bi"><span data-es>Bajo el alias <strong>xuzu</strong> explora producción electrónica e instrumental de forma personal</span><span data-en>Under the alias <strong>xuzu</strong> he explores electronic and instrumental production on a personal level</span></div>
+          <div class="bi"><span data-es>Bajo el alias <strong>xužu</strong> explora producción electrónica e instrumental de forma personal</span><span data-en>Under the alias <strong>xužu</strong> he explores electronic and instrumental production on a personal level</span></div>
         </div>
         <div class="rule"></div>
         <div class="lbl">Sponsor</div>
@@ -314,7 +316,41 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
   </div>
 </div>
 
-<!-- 7 COMPOSICIÓN & ARREGLOS -->
+<!-- 7 DESARROLLO -->
+<div class="slide">
+  <svg class="wave" viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+    <path d="M300,0 Q450,175 350,350 Q250,525 400,700 L500,700 L500,0 Z" fill="#8B7ABE" opacity=".06"/>
+  </svg>
+  <div class="inner">
+    <div class="lbl" data-es>Desarrollo · osc[AV]lab</div><div class="lbl" data-en>Development · osc[AV]lab</div>
+    <div class="sh" data-es>Herramientas propias.</div><div class="sh" data-en>Building the tools.</div>
+    <div class="g2">
+      <div>
+        <div class="sub" data-es>A través de osc[AV]lab diseña y desarrolla aplicaciones, plugins, instrumentos web y firmware para música y espectáculos en vivo. Cada herramienta parte de una necesidad real en el estudio o en el escenario.</div>
+        <div class="sub" data-en>Through osc[AV]lab he designs and develops apps, plugins, web instruments and firmware for music and live shows. Each tool starts from a real need in the studio or on stage.</div>
+        <div class="tags"><span class="tag">macOS</span><span class="tag">AU · VST3</span><span class="tag">Web</span><span class="tag">Firmware</span><span class="tag">MIDI · OSC</span><span class="tag">LTC · MTC</span></div>
+        <a class="media-link" style="margin-top:20px" href="https://oscavlab.github.io/manuales/" target="_blank" rel="noopener"><span data-es>Manuales interactivos</span><span data-en>Interactive manuals</span></a>
+      </div>
+      <div>
+        <div class="lbl" data-es>Áreas</div><div class="lbl" data-en>Areas</div>
+        <div class="bl">
+          <div class="bi" data-es><span><strong>Directo</strong> — host de plugins con consola, código de tiempo y control de Ableton Live</span></div>
+          <div class="bi" data-en><span><strong>Live</strong> — plugin host with mixing console, timecode and Ableton Live control</span></div>
+          <div class="bi" data-es><span><strong>Sistemas de sonido</strong> — de la medición al filtro de corrección</span></div>
+          <div class="bi" data-en><span><strong>Sound systems</strong> — from measurement to correction filter</span></div>
+          <div class="bi" data-es><span><strong>Producción técnica</strong> — planos de escenario, racks, patchbays y escenas de consola</span></div>
+          <div class="bi" data-en><span><strong>Technical production</strong> — stage plots, racks, patchbays and console scenes</span></div>
+          <div class="bi" data-es><span><strong>Instrumentos</strong> — secuenciadores, y datos de la naturaleza convertidos en MIDI</span></div>
+          <div class="bi" data-en><span><strong>Instruments</strong> — sequencers, and nature data turned into MIDI</span></div>
+          <div class="bi" data-es><span><strong>Firmware</strong> — nuevas funciones para sintetizadores y módulos Eurorack</span></div>
+          <div class="bi" data-en><span><strong>Firmware</strong> — new functions for synthesizers and Eurorack modules</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 8 COMPOSICIÓN & ARREGLOS -->
 <div class="slide">
   <svg class="wave" viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
     <path d="M300,0 Q450,175 350,350 Q250,525 400,700 L500,700 L500,0 Z" fill="#8B7ABE" opacity=".06"/>
@@ -349,7 +385,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
   </div>
 </div>
 
-<!-- 8 EN ESCENA & PREMIOS -->
+<!-- 9 EN ESCENA & PREMIOS -->
 <div class="slide">
   <svg class="wave" viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
     <path d="M300,0 Q450,175 350,350 Q250,525 400,700 L500,700 L500,0 Z" fill="#8B7ABE" opacity=".06"/>
@@ -362,6 +398,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
         <div class="fw">
           <div>
             <div class="fl">LaTorre</div>
+            <div class="fr"><span>Gala Casa Ecuador, F1 Abu Dhabi</span><span>2025</span></div>
             <div class="fr"><span>Festival Capitol Land</span><span>2024</span></div>
             <div class="fr"><span>BIME, Bilbao</span><span>2023</span></div>
             <div class="fr"><span>Underfest, Vigo</span><span>2023</span></div>
@@ -401,7 +438,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
   </div>
 </div>
 
-<!-- 9 PRENSA & OTROS -->
+<!-- 10 PRENSA & OTROS -->
 <div class="slide">
   <svg class="wave" viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
     <path d="M300,0 Q450,175 350,350 Q250,525 400,700 L500,700 L500,0 Z" fill="#8B7ABE" opacity=".06"/>
@@ -436,7 +473,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
   </div>
 </div>
 
-<!-- 10 CONTACTO -->
+<!-- 11 CONTACTO -->
 <div class="slide">
   <svg class="wave" viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
     <defs><linearGradient id="wg2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#8B7ABE"/><stop offset="100%" stop-color="#2A1F5C"/></linearGradient></defs>
@@ -448,7 +485,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
     <div class="sh" data-es>Hablemos.</div><div class="sh" data-en>Let's talk.</div>
     <div class="g2" style="margin-top:12px">
       <div class="clinks">
-        <a class="clink" href="/cdn-cgi/l/email-protection#30515c555a515e54425f1e5d555e545f4a511e435470575d51595c1e535f5d"><span><span class="__cf_email__" data-cfemail="85e4e9e0efe4ebe1f7eaabe8e0ebe1eaffe4abf6e1c5e2e8e4ece9abe6eae8">[email&#160;protected]</span></span><span class="clbl">Email</span></a>
+        <a class="clink" href="mailto:hola@oscavlab.com"><span>hola@oscavlab.com</span><span class="clbl">Email</span></a>
         <a class="clink" href="https://www.instagram.com/xuzu593/" target="_blank" rel="noopener"><span>@xuzu593</span><span class="clbl">Instagram</span></a>
         <a class="clink" href="https://www.linkedin.com/in/alejandro-mendozac/" target="_blank" rel="noopener"><span>alejandro-mendozac</span><span class="clbl">LinkedIn</span></a>
         <a class="clink" href="https://credits.muso.ai/profile/ef3a53d1-918f-4f57-a1a6-11acfc75f50c/credits" target="_blank" rel="noopener"><span data-es>Ver créditos</span><span data-en>Credits</span><span class="clbl">Muso.ai</span></a>
@@ -471,7 +508,7 @@ html,body{height:100%;overflow:hidden;background:#0E0D11;color:#F0EDF8;font-fami
 </div>
 
 <script>
-var N=10, cur=0;
+var N=11, cur=0;
 var slider, uctr, udots;
 
 function goTo(n){
@@ -500,9 +537,6 @@ window.addEventListener('DOMContentLoaded',function(){
       udots.appendChild(d);
     })(i);
   }
-
-  var el=document.getElementById('email-link');
-  if(el){el.href='mailto:alejandro.mendoza.sd@gmail.com';}
 
   document.addEventListener('keydown',function(e){
     if(e.key==='ArrowRight'||e.key==='ArrowDown') goTo(cur+1);
